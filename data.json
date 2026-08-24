@@ -1,0 +1,24 @@
+{
+  "employes": [],
+  "retards": [],
+  "absences": [],
+  "lid": 0,
+  "parc": {
+    "vehicules": [],
+    "chauffeurs": [],
+    "missions": [],
+    "carburant": [],
+    "maintenance": [],
+    "documents": [],
+    "depenses": [],
+    "incidents": [],
+    "gpsEvents": [],
+    "zones": []
+  },
+  "settings": {
+    "rhUsername": "admin",
+    "rhPasswordSalt": "9068884fe4591363c0e4bc58fcd0cd84",
+    "rhPasswordHash": "ac6d22e3a3d09c037f1b4495587cdd3c3277f70ac53b365068444cf2e05597fa32c3f7fb29246e3b40fc6a0289f84148dcdb6b76ba492d8745f06e9206e25b0d",
+    "kioskToken": "GMASM6ZU"
+  }
+}
